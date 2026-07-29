@@ -26,7 +26,7 @@ Each pet folder contains:
 2. Clone this repository:
 
 ```bash
-git clone https://github.com/JiaqiLin1123/WangOu520.git
+git clone https://github.com/lam1128/WangOu520.git
 cd WangOu520
 ```
 
